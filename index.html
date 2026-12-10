@@ -615,7 +615,7 @@ footer { text-align: center; padding: 20px 0 10px; border-top: 1px dashed var(--
       <div class="ov-card ov-t1" onclick="goTo('task1')">
         <div class="ov-icon">✂️</div>
         <h4>Task 1 · 45 min</h4>
-        <p>Cutting &amp; editing — Object Selection, Remove Tool, Pen Tool</p>
+        <p>Editing &amp; cutting — Levels, Camera Raw, Object Selection, Remove Tool, Pen Tool</p>
       </div>
       <div class="ov-card ov-t2" onclick="goTo('task2')">
         <div class="ov-icon">✨</div>
@@ -678,6 +678,24 @@ footer { text-align: center; padding: 20px 0 10px; border-top: 1px dashed var(--
       <div class="step-item">
         <div class="step-header" onclick="toggleStep(this)">
           <div class="step-num">1</div>
+          <div class="step-title-text">Balance Light &amp; Colour First</div>
+          <div class="step-toggle">▶</div>
+        </div>
+        <div class="step-body">
+          <p>Scans and photos often look grey, dark or yellow. Fix your image <strong>before</strong> you place it in the A3 page.</p>
+          <ol>
+            <li><strong translate="no">File → Open</strong> → your scan or photo</li>
+            <li><strong translate="no">Image → Adjustments → Levels</strong> <small>(Cmd/Ctrl + L)</small><br>Drag the black and white sliders in until they touch the edges of the graph → OK. This adds contrast and makes the paper white.</li>
+            <li><strong translate="no">Filter → Camera Raw Filter…</strong><br>Move <strong>Temperature</strong> (left = cooler, right = warmer) and <strong>Tint</strong> (left = green, right = magenta) until the paper looks clean white — not too bright → OK.</li>
+            <li><strong translate="no">File → Save As</strong> → JPEG. Use this edited image in step 2.</li>
+          </ol>
+          <div class="notice"><strong>Camera Raw greyed out?</strong> The file is CMYK. Go to <strong translate="no">Image → Mode → RGB Color</strong> first.</div>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-header" onclick="toggleStep(this)">
+          <div class="step-num">2</div>
           <div class="step-title-text">Prepare Your Document</div>
           <div class="step-toggle">▶</div>
         </div>
@@ -697,7 +715,7 @@ footer { text-align: center; padding: 20px 0 10px; border-top: 1px dashed var(--
 
       <div class="step-item">
         <div class="step-header" onclick="toggleStep(this)">
-          <div class="step-num">2</div>
+          <div class="step-num">3</div>
           <div class="step-title-text">Object Selection Tool</div>
           <div class="step-toggle">▶</div>
         </div>
@@ -721,7 +739,7 @@ footer { text-align: center; padding: 20px 0 10px; border-top: 1px dashed var(--
 
       <div class="step-item">
         <div class="step-header" onclick="toggleStep(this)">
-          <div class="step-num">3</div>
+          <div class="step-num">4</div>
           <div class="step-title-text">Remove Tool</div>
           <div class="step-toggle">▶</div>
         </div>
@@ -738,7 +756,7 @@ footer { text-align: center; padding: 20px 0 10px; border-top: 1px dashed var(--
 
       <div class="step-item">
         <div class="step-header" onclick="toggleStep(this)">
-          <div class="step-num">4</div>
+          <div class="step-num">5</div>
           <div class="step-title-text">Pen Tool — Precise Cutouts</div>
           <div class="step-toggle">▶</div>
         </div>
@@ -765,6 +783,8 @@ footer { text-align: center; padding: 20px 0 10px; border-top: 1px dashed var(--
 
     <div class="checklist">
       <h3>Task 1 Checklist ✓</h3>
+      <div class="ci"><div class="chk" onclick="tog(this)"></div><span class="cl">Balanced my image with Levels</span></div>
+      <div class="ci"><div class="chk" onclick="tog(this)"></div><span class="cl">Corrected colour with Camera Raw Filter</span></div>
       <div class="ci"><div class="chk" onclick="tog(this)"></div><span class="cl">Created A3 document · 300 dpi · CMYK</span></div>
       <div class="ci"><div class="chk" onclick="tog(this)"></div><span class="cl">Used Object Selection Tool to remove an element</span></div>
       <div class="ci"><div class="chk" onclick="tog(this)"></div><span class="cl">Used Remove Tool to brush away a small detail</span></div>
